@@ -1,0 +1,1498 @@
+{
+  "name": "Chad",
+  "slug": "chad",
+  "iso2": "TD",
+  "accent": "#002664",
+  "capital": "N'Djamena",
+  "officialName": "Republic of Chad",
+  "tagline": "N'Djamena files of the Halina III government, reshuffled on 1 April 2026",
+  "population": "~18 million (2025 estimate)",
+  "departmentsOnline": 24,
+  "languages": [
+    "French",
+    "Arabic"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "The cabinet is the 1 April 2026 reshuffle, not an older transition list",
+    "Bilingualism is in the education ministry's title",
+    "Provinces from Tibesti to the Logone are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-public-health-and-prevention",
+    "ministry-of-national-education-bilingualism-and-civic-promotion",
+    "ministry-of-higher-education-scientific-research-and-vocational-training",
+    "ministry-of-finance-budget-economy-plan-and-international-cooperation",
+    "ministry-of-territorial-administration-and-decentralisation",
+    "ministry-of-foreign-affairs-african-integration-and-chadians-abroad"
+  ],
+  "nationalFocus": "Halina III in N'Djamena: bilingual education, public health and prevention, and the Lake Chad fisheries desk.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Department",
+      "Sub-prefecture"
+    ],
+    "regions": [
+      {
+        "name": "N'Djamena",
+        "districts": [
+          {
+            "name": "N'Djamena",
+            "areas": [
+              "N'Djamena",
+              "Moursal"
+            ]
+          },
+          {
+            "name": "Moursal",
+            "areas": [
+              "Moursal",
+              "N'Djamena"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chari-Baguirmi",
+        "districts": [
+          {
+            "name": "Massenya",
+            "areas": [
+              "Massenya",
+              "Dourbali"
+            ]
+          },
+          {
+            "name": "Dourbali",
+            "areas": [
+              "Dourbali",
+              "Massenya"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Logone Occidental",
+        "districts": [
+          {
+            "name": "Moundou",
+            "areas": [
+              "Moundou",
+              "Beinamar"
+            ]
+          },
+          {
+            "name": "Beinamar",
+            "areas": [
+              "Beinamar",
+              "Moundou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Logone Oriental",
+        "districts": [
+          {
+            "name": "Doba",
+            "areas": [
+              "Doba",
+              "Bébédjia"
+            ]
+          },
+          {
+            "name": "Bébédjia",
+            "areas": [
+              "Bébédjia",
+              "Doba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mayo-Kebbi Est",
+        "districts": [
+          {
+            "name": "Bongor",
+            "areas": [
+              "Bongor",
+              "Gounou-Gaya"
+            ]
+          },
+          {
+            "name": "Gounou-Gaya",
+            "areas": [
+              "Gounou-Gaya",
+              "Bongor"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mayo-Kebbi Ouest",
+        "districts": [
+          {
+            "name": "Pala",
+            "areas": [
+              "Pala",
+              "Léré"
+            ]
+          },
+          {
+            "name": "Léré",
+            "areas": [
+              "Léré",
+              "Pala"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ouaddaï",
+        "districts": [
+          {
+            "name": "Abéché",
+            "areas": [
+              "Abéché",
+              "Adré"
+            ]
+          },
+          {
+            "name": "Adré",
+            "areas": [
+              "Adré",
+              "Abéché"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Wadi Fira",
+        "districts": [
+          {
+            "name": "Biltine",
+            "areas": [
+              "Biltine",
+              "Guéréda"
+            ]
+          },
+          {
+            "name": "Guéréda",
+            "areas": [
+              "Guéréda",
+              "Biltine"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guéra",
+        "districts": [
+          {
+            "name": "Mongo",
+            "areas": [
+              "Mongo",
+              "Bitkine"
+            ]
+          },
+          {
+            "name": "Bitkine",
+            "areas": [
+              "Bitkine",
+              "Mongo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Moyen-Chari",
+        "districts": [
+          {
+            "name": "Sarh",
+            "areas": [
+              "Sarh",
+              "Kyabé"
+            ]
+          },
+          {
+            "name": "Kyabé",
+            "areas": [
+              "Kyabé",
+              "Sarh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lac",
+        "districts": [
+          {
+            "name": "Bol",
+            "areas": [
+              "Bol",
+              "Bagassola"
+            ]
+          },
+          {
+            "name": "Bagassola",
+            "areas": [
+              "Bagassola",
+              "Bol"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tibesti",
+        "districts": [
+          {
+            "name": "Bardaï",
+            "areas": [
+              "Bardaï",
+              "Zouar"
+            ]
+          },
+          {
+            "name": "Zouar",
+            "areas": [
+              "Zouar",
+              "Bardaï"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Borkou",
+        "districts": [
+          {
+            "name": "Faya-Largeau",
+            "areas": [
+              "Faya-Largeau",
+              "Kirdimi"
+            ]
+          },
+          {
+            "name": "Kirdimi",
+            "areas": [
+              "Kirdimi",
+              "Faya-Largeau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Salamat",
+        "districts": [
+          {
+            "name": "Am Timan",
+            "areas": [
+              "Am Timan",
+              "Abou Deia"
+            ]
+          },
+          {
+            "name": "Abou Deia",
+            "areas": [
+              "Abou Deia",
+              "Am Timan"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic whose presidency has a military origin. Mahamat Idriss Déby took power after his father's death, later stood in an election, and now names the prime minister. The April 2026 reshuffle is the current cabinet.",
+  "executive": "Verified 2 December 2026: President Mahamat Idriss Déby; Prime Minister Allamaye Halina. The Halina III team was formed on 1 April 2026, described as a 36-member reshuffle that opened places to the opposition. Public health and prevention, and national education with bilingualism, are separate ministries.",
+  "repoDescription": "Chad portal for Allamaye Halina's 1 April 2026 cabinet in N'Djamena: bilingual education and public health and prevention. By Imran Ahmed.",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Gouvernement_Halina_III",
+    "https://www.alwihdainfo.com/Tchad-composition-du-nouveau-gouvernement-du-1er-avril-2026_a148924.html"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-public-health-and-prevention",
+      "name": "Ministry of Public Health and Prevention",
+      "description": "Ministry of Public Health and Prevention is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carnet de santé",
+          "description": "Carnet de santé is filed with Ministry of Public Health and Prevention. Ministry of Public Health and Prevention is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Fiche de prévention",
+          "description": "Fiche de prévention is filed with Ministry of Public Health and Prevention. Ministry of Public Health and Prevention is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Certificat de vaccination",
+          "description": "Certificat de vaccination is filed with Ministry of Public Health and Prevention. Ministry of Public Health and Prevention is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carnet de santé file, so Ministry of Public Health and Prevention sends the applicant back.",
+        "Fiche de prévention slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat de vaccination was issued without the stamp Ministry of Public Health and Prevention requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Public Health and Prevention will not open a Carnet de santé file from a phone photo alone.",
+        "Keep the stamped receipt for Fiche de prévention with the carte nationale d'identité until Ministry of Public Health and Prevention marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de santé",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carnet de santé",
+              "body": "Ministry of Public Health and Prevention is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carnet de santé form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carnet de santé receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-national-education-bilingualism-and-civic-promotion",
+      "name": "Ministry of National Education, Bilingualism and Civic Promotion",
+      "description": "Ministry of National Education, Bilingualism and Civic Promotion is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is filed with Ministry of National Education, Bilingualism and Civic Promotion. Ministry of National Education, Bilingualism and Civic Promotion is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Certificat bilingue",
+          "description": "Certificat bilingue is filed with Ministry of National Education, Bilingualism and Civic Promotion. Ministry of National Education, Bilingualism and Civic Promotion is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier enseignant",
+          "description": "Dossier enseignant is filed with Ministry of National Education, Bilingualism and Civic Promotion. Ministry of National Education, Bilingualism and Civic Promotion is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Inscription scolaire file, so Ministry of National Education, Bilingualism and Civic Promotion sends the applicant back.",
+        "Certificat bilingue slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier enseignant was issued without the stamp Ministry of National Education, Bilingualism and Civic Promotion requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of National Education, Bilingualism and Civic Promotion will not open a Inscription scolaire file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat bilingue with the carte nationale d'identité until Ministry of National Education, Bilingualism and Civic Promotion marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription scolaire",
+              "body": "Ministry of National Education, Bilingualism and Civic Promotion is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Inscription scolaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription scolaire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-higher-education-scientific-research-and-vocational-training",
+      "name": "Ministry of Higher Education, Scientific Research and Vocational Training",
+      "description": "Ministry of Higher Education, Scientific Research and Vocational Training is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "University",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Inscription universitaire",
+          "description": "Inscription universitaire is filed with Ministry of Higher Education, Scientific Research and Vocational Training. Ministry of Higher Education, Scientific Research and Vocational Training is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Équivalence de diplôme",
+          "description": "Équivalence de diplôme is filed with Ministry of Higher Education, Scientific Research and Vocational Training. Ministry of Higher Education, Scientific Research and Vocational Training is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier de formation",
+          "description": "Dossier de formation is filed with Ministry of Higher Education, Scientific Research and Vocational Training. Ministry of Higher Education, Scientific Research and Vocational Training is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Inscription universitaire file, so Ministry of Higher Education, Scientific Research and Vocational Training sends the applicant back.",
+        "Équivalence de diplôme slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de formation was issued without the stamp Ministry of Higher Education, Scientific Research and Vocational Training requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Higher Education, Scientific Research and Vocational Training will not open a Inscription universitaire file from a phone photo alone.",
+        "Keep the stamped receipt for Équivalence de diplôme with the carte nationale d'identité until Ministry of Higher Education, Scientific Research and Vocational Training marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription universitaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription universitaire",
+              "body": "Ministry of Higher Education, Scientific Research and Vocational Training is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Inscription universitaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription universitaire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance-budget-economy-plan-and-international-cooperation",
+      "name": "Ministry of Finance, Budget, Economy, Plan and International Cooperation",
+      "description": "Ministry of Finance, Budget, Economy, Plan and International Cooperation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Attestation fiscale",
+          "description": "Attestation fiscale is filed with Ministry of Finance, Budget, Economy, Plan and International Cooperation. Ministry of Finance, Budget, Economy, Plan and International Cooperation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Déclaration d'impôts",
+          "description": "Déclaration d'impôts is filed with Ministry of Finance, Budget, Economy, Plan and International Cooperation. Ministry of Finance, Budget, Economy, Plan and International Cooperation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier de coopération",
+          "description": "Dossier de coopération is filed with Ministry of Finance, Budget, Economy, Plan and International Cooperation. Ministry of Finance, Budget, Economy, Plan and International Cooperation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Attestation fiscale file, so Ministry of Finance, Budget, Economy, Plan and International Cooperation sends the applicant back.",
+        "Déclaration d'impôts slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de coopération was issued without the stamp Ministry of Finance, Budget, Economy, Plan and International Cooperation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Finance, Budget, Economy, Plan and International Cooperation will not open a Attestation fiscale file from a phone photo alone.",
+        "Keep the stamped receipt for Déclaration d'impôts with the carte nationale d'identité until Ministry of Finance, Budget, Economy, Plan and International Cooperation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attestation fiscale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Attestation fiscale",
+              "body": "Ministry of Finance, Budget, Economy, Plan and International Cooperation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Attestation fiscale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Attestation fiscale receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territorial-administration-and-decentralisation",
+      "name": "Ministry of Territorial Administration and Decentralisation",
+      "description": "Ministry of Territorial Administration and Decentralisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Certificat de résidence",
+          "description": "Certificat de résidence is filed with Ministry of Territorial Administration and Decentralisation. Ministry of Territorial Administration and Decentralisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Acte de naissance",
+          "description": "Acte de naissance is filed with Ministry of Territorial Administration and Decentralisation. Ministry of Territorial Administration and Decentralisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier de commune",
+          "description": "Dossier de commune is filed with Ministry of Territorial Administration and Decentralisation. Ministry of Territorial Administration and Decentralisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Certificat de résidence file, so Ministry of Territorial Administration and Decentralisation sends the applicant back.",
+        "Acte de naissance slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de commune was issued without the stamp Ministry of Territorial Administration and Decentralisation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Territorial Administration and Decentralisation will not open a Certificat de résidence file from a phone photo alone.",
+        "Keep the stamped receipt for Acte de naissance with the carte nationale d'identité until Ministry of Territorial Administration and Decentralisation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de résidence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de résidence",
+              "body": "Ministry of Territorial Administration and Decentralisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Certificat de résidence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de résidence receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-african-integration-and-chadians-abroad",
+      "name": "Ministry of Foreign Affairs, African Integration and Chadians Abroad",
+      "description": "Ministry of Foreign Affairs, African Integration and Chadians Abroad is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is filed with Ministry of Foreign Affairs, African Integration and Chadians Abroad. Ministry of Foreign Affairs, African Integration and Chadians Abroad is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is filed with Ministry of Foreign Affairs, African Integration and Chadians Abroad. Ministry of Foreign Affairs, African Integration and Chadians Abroad is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Note de visa",
+          "description": "Note de visa is filed with Ministry of Foreign Affairs, African Integration and Chadians Abroad. Ministry of Foreign Affairs, African Integration and Chadians Abroad is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Enregistrement consulaire file, so Ministry of Foreign Affairs, African Integration and Chadians Abroad sends the applicant back.",
+        "Légalisation slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note de visa was issued without the stamp Ministry of Foreign Affairs, African Integration and Chadians Abroad requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Foreign Affairs, African Integration and Chadians Abroad will not open a Enregistrement consulaire file from a phone photo alone.",
+        "Keep the stamped receipt for Légalisation with the carte nationale d'identité until Ministry of Foreign Affairs, African Integration and Chadians Abroad marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Enregistrement consulaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Enregistrement consulaire",
+              "body": "Ministry of Foreign Affairs, African Integration and Chadians Abroad is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Enregistrement consulaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Enregistrement consulaire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-keeper-of-the-seals-and-human-rights",
+      "name": "Ministry of Justice, Keeper of the Seals and Human Rights",
+      "description": "Ministry of Justice, Keeper of the Seals and Human Rights is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is filed with Ministry of Justice, Keeper of the Seals and Human Rights. Ministry of Justice, Keeper of the Seals and Human Rights is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Copie de jugement",
+          "description": "Copie de jugement is filed with Ministry of Justice, Keeper of the Seals and Human Rights. Ministry of Justice, Keeper of the Seals and Human Rights is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Plainte droits humains",
+          "description": "Plainte droits humains is filed with Ministry of Justice, Keeper of the Seals and Human Rights. Ministry of Justice, Keeper of the Seals and Human Rights is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Casier judiciaire file, so Ministry of Justice, Keeper of the Seals and Human Rights sends the applicant back.",
+        "Copie de jugement slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte droits humains was issued without the stamp Ministry of Justice, Keeper of the Seals and Human Rights requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Justice, Keeper of the Seals and Human Rights will not open a Casier judiciaire file from a phone photo alone.",
+        "Keep the stamped receipt for Copie de jugement with the carte nationale d'identité until Ministry of Justice, Keeper of the Seals and Human Rights marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Casier judiciaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Casier judiciaire",
+              "body": "Ministry of Justice, Keeper of the Seals and Human Rights is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Casier judiciaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Casier judiciaire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-women-and-childhood",
+      "name": "Ministry of Women and Childhood",
+      "description": "Ministry of Women and Childhood is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Dossier de protection",
+          "description": "Dossier de protection is filed with Ministry of Women and Childhood. Ministry of Women and Childhood is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Programme enfance",
+          "description": "Programme enfance is filed with Ministry of Women and Childhood. Ministry of Women and Childhood is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Plainte familiale",
+          "description": "Plainte familiale is filed with Ministry of Women and Childhood. Ministry of Women and Childhood is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Dossier de protection file, so Ministry of Women and Childhood sends the applicant back.",
+        "Programme enfance slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte familiale was issued without the stamp Ministry of Women and Childhood requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Women and Childhood will not open a Dossier de protection file from a phone photo alone.",
+        "Keep the stamped receipt for Programme enfance with the carte nationale d'identité until Ministry of Women and Childhood marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier de protection",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier de protection",
+              "body": "Ministry of Women and Childhood is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Dossier de protection form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier de protection receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-water-and-energy",
+      "name": "Ministry of Water and Energy",
+      "description": "Ministry of Water and Energy is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Contrat d'électricité",
+          "description": "Contrat d'électricité is filed with Ministry of Water and Energy. Ministry of Water and Energy is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Branchement d'eau",
+          "description": "Branchement d'eau is filed with Ministry of Water and Energy. Ministry of Water and Energy is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Permis hydraulique",
+          "description": "Permis hydraulique is filed with Ministry of Water and Energy. Ministry of Water and Energy is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Contrat d'électricité file, so Ministry of Water and Energy sends the applicant back.",
+        "Branchement d'eau slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis hydraulique was issued without the stamp Ministry of Water and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Water and Energy will not open a Contrat d'électricité file from a phone photo alone.",
+        "Keep the stamped receipt for Branchement d'eau with the carte nationale d'identité until Ministry of Water and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrat d'électricité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Contrat d'électricité",
+              "body": "Ministry of Water and Energy is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Contrat d'électricité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Contrat d'électricité receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-action-solidarity-and-humanitarian-affairs",
+      "name": "Ministry of Social Action, Solidarity and Humanitarian Affairs",
+      "description": "Ministry of Social Action, Solidarity and Humanitarian Affairs is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Dossier d'aide sociale",
+          "description": "Dossier d'aide sociale is filed with Ministry of Social Action, Solidarity and Humanitarian Affairs. Ministry of Social Action, Solidarity and Humanitarian Affairs is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Note humanitaire",
+          "description": "Note humanitaire is filed with Ministry of Social Action, Solidarity and Humanitarian Affairs. Ministry of Social Action, Solidarity and Humanitarian Affairs is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Allocation de solidarité",
+          "description": "Allocation de solidarité is filed with Ministry of Social Action, Solidarity and Humanitarian Affairs. Ministry of Social Action, Solidarity and Humanitarian Affairs is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Dossier d'aide sociale file, so Ministry of Social Action, Solidarity and Humanitarian Affairs sends the applicant back.",
+        "Note humanitaire slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Allocation de solidarité was issued without the stamp Ministry of Social Action, Solidarity and Humanitarian Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Social Action, Solidarity and Humanitarian Affairs will not open a Dossier d'aide sociale file from a phone photo alone.",
+        "Keep the stamped receipt for Note humanitaire with the carte nationale d'identité until Ministry of Social Action, Solidarity and Humanitarian Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier d'aide sociale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier d'aide sociale",
+              "body": "Ministry of Social Action, Solidarity and Humanitarian Affairs is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Dossier d'aide sociale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier d'aide sociale receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-armed-forces-veterans-and-war-victims",
+      "name": "Ministry of the Armed Forces, Veterans and War Victims",
+      "description": "Ministry of the Armed Forces, Veterans and War Victims is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Certificat de service",
+          "description": "Certificat de service is filed with Ministry of the Armed Forces, Veterans and War Victims. Ministry of the Armed Forces, Veterans and War Victims is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier d'ancien combattant",
+          "description": "Dossier d'ancien combattant is filed with Ministry of the Armed Forces, Veterans and War Victims. Ministry of the Armed Forces, Veterans and War Victims is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Habilitation défense",
+          "description": "Habilitation défense is filed with Ministry of the Armed Forces, Veterans and War Victims. Ministry of the Armed Forces, Veterans and War Victims is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Certificat de service file, so Ministry of the Armed Forces, Veterans and War Victims sends the applicant back.",
+        "Dossier d'ancien combattant slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Habilitation défense was issued without the stamp Ministry of the Armed Forces, Veterans and War Victims requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of the Armed Forces, Veterans and War Victims will not open a Certificat de service file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier d'ancien combattant with the carte nationale d'identité until Ministry of the Armed Forces, Veterans and War Victims marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de service",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de service",
+              "body": "Ministry of the Armed Forces, Veterans and War Victims is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Certificat de service form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de service receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-public-security-and-immigration",
+      "name": "Ministry of Public Security and Immigration",
+      "description": "Ministry of Public Security and Immigration is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carte nationale d'identité",
+          "description": "Carte nationale d'identité is filed with Ministry of Public Security and Immigration. Ministry of Public Security and Immigration is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Passeport",
+          "description": "Passeport is filed with Ministry of Public Security and Immigration. Ministry of Public Security and Immigration is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Certificat d'immigration",
+          "description": "Certificat d'immigration is filed with Ministry of Public Security and Immigration. Ministry of Public Security and Immigration is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carte nationale d'identité file, so Ministry of Public Security and Immigration sends the applicant back.",
+        "Passeport slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat d'immigration was issued without the stamp Ministry of Public Security and Immigration requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Public Security and Immigration will not open a Carte nationale d'identité file from a phone photo alone.",
+        "Keep the stamped receipt for Passeport with the carte nationale d'identité until Ministry of Public Security and Immigration marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte nationale d'identité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte nationale d'identité",
+              "body": "Ministry of Public Security and Immigration is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carte nationale d'identité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte nationale d'identité receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-infrastructure-opening-up-and-road-maintenance",
+      "name": "Ministry of Infrastructure, Opening-up and Road Maintenance",
+      "description": "Ministry of Infrastructure, Opening-up and Road Maintenance is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Bus",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Rapport de route",
+          "description": "Rapport de route is filed with Ministry of Infrastructure, Opening-up and Road Maintenance. Ministry of Infrastructure, Opening-up and Road Maintenance is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Permis de transport",
+          "description": "Permis de transport is filed with Ministry of Infrastructure, Opening-up and Road Maintenance. Ministry of Infrastructure, Opening-up and Road Maintenance is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier de désenclavement",
+          "description": "Dossier de désenclavement is filed with Ministry of Infrastructure, Opening-up and Road Maintenance. Ministry of Infrastructure, Opening-up and Road Maintenance is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Rapport de route file, so Ministry of Infrastructure, Opening-up and Road Maintenance sends the applicant back.",
+        "Permis de transport slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de désenclavement was issued without the stamp Ministry of Infrastructure, Opening-up and Road Maintenance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Infrastructure, Opening-up and Road Maintenance will not open a Rapport de route file from a phone photo alone.",
+        "Keep the stamped receipt for Permis de transport with the carte nationale d'identité until Ministry of Infrastructure, Opening-up and Road Maintenance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rapport de route",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Rapport de route",
+              "body": "Ministry of Infrastructure, Opening-up and Road Maintenance is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Rapport de route form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Rapport de route receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mines-petroleum-and-geology",
+      "name": "Ministry of Mines, Petroleum and Geology",
+      "description": "Ministry of Mines, Petroleum and Geology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Mountain",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permis pétrolier",
+          "description": "Permis pétrolier is filed with Ministry of Mines, Petroleum and Geology. Ministry of Mines, Petroleum and Geology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Permis minier",
+          "description": "Permis minier is filed with Ministry of Mines, Petroleum and Geology. Ministry of Mines, Petroleum and Geology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Note géologique",
+          "description": "Note géologique is filed with Ministry of Mines, Petroleum and Geology. Ministry of Mines, Petroleum and Geology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis pétrolier file, so Ministry of Mines, Petroleum and Geology sends the applicant back.",
+        "Permis minier slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note géologique was issued without the stamp Ministry of Mines, Petroleum and Geology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Mines, Petroleum and Geology will not open a Permis pétrolier file from a phone photo alone.",
+        "Keep the stamped receipt for Permis minier with the carte nationale d'identité until Ministry of Mines, Petroleum and Geology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis pétrolier",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis pétrolier",
+              "body": "Ministry of Mines, Petroleum and Geology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis pétrolier form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis pétrolier receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territorial-planning-and-urbanism",
+      "name": "Ministry of Territorial Planning and Urbanism",
+      "description": "Ministry of Territorial Planning and Urbanism is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permis d'urbanisme",
+          "description": "Permis d'urbanisme is filed with Ministry of Territorial Planning and Urbanism. Ministry of Territorial Planning and Urbanism is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Plan de lotissement",
+          "description": "Plan de lotissement is filed with Ministry of Territorial Planning and Urbanism. Ministry of Territorial Planning and Urbanism is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier foncier",
+          "description": "Dossier foncier is filed with Ministry of Territorial Planning and Urbanism. Ministry of Territorial Planning and Urbanism is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis d'urbanisme file, so Ministry of Territorial Planning and Urbanism sends the applicant back.",
+        "Plan de lotissement slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier foncier was issued without the stamp Ministry of Territorial Planning and Urbanism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Territorial Planning and Urbanism will not open a Permis d'urbanisme file from a phone photo alone.",
+        "Keep the stamped receipt for Plan de lotissement with the carte nationale d'identité until Ministry of Territorial Planning and Urbanism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis d'urbanisme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis d'urbanisme",
+              "body": "Ministry of Territorial Planning and Urbanism is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis d'urbanisme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis d'urbanisme receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-public-service-and-social-dialogue",
+      "name": "Ministry of the Public Service and Social Dialogue",
+      "description": "Ministry of the Public Service and Social Dialogue is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Dossier de fonction publique",
+          "description": "Dossier de fonction publique is filed with Ministry of the Public Service and Social Dialogue. Ministry of the Public Service and Social Dialogue is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Note de dialogue social",
+          "description": "Note de dialogue social is filed with Ministry of the Public Service and Social Dialogue. Ministry of the Public Service and Social Dialogue is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Acte de nomination",
+          "description": "Acte de nomination is filed with Ministry of the Public Service and Social Dialogue. Ministry of the Public Service and Social Dialogue is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Dossier de fonction publique file, so Ministry of the Public Service and Social Dialogue sends the applicant back.",
+        "Note de dialogue social slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Acte de nomination was issued without the stamp Ministry of the Public Service and Social Dialogue requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of the Public Service and Social Dialogue will not open a Dossier de fonction publique file from a phone photo alone.",
+        "Keep the stamped receipt for Note de dialogue social with the carte nationale d'identité until Ministry of the Public Service and Social Dialogue marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier de fonction publique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier de fonction publique",
+              "body": "Ministry of the Public Service and Social Dialogue is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Dossier de fonction publique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier de fonction publique receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communications-the-digital-economy-and-digitalisation",
+      "name": "Ministry of Communications, the Digital Economy and Digitalisation",
+      "description": "Ministry of Communications, the Digital Economy and Digitalisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Compte numérique",
+          "description": "Compte numérique is filed with Ministry of Communications, the Digital Economy and Digitalisation. Ministry of Communications, the Digital Economy and Digitalisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence média",
+          "description": "Licence média is filed with Ministry of Communications, the Digital Economy and Digitalisation. Ministry of Communications, the Digital Economy and Digitalisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Plainte télécom",
+          "description": "Plainte télécom is filed with Ministry of Communications, the Digital Economy and Digitalisation. Ministry of Communications, the Digital Economy and Digitalisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Compte numérique file, so Ministry of Communications, the Digital Economy and Digitalisation sends the applicant back.",
+        "Licence média slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte télécom was issued without the stamp Ministry of Communications, the Digital Economy and Digitalisation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Communications, the Digital Economy and Digitalisation will not open a Compte numérique file from a phone photo alone.",
+        "Keep the stamped receipt for Licence média with the carte nationale d'identité until Ministry of Communications, the Digital Economy and Digitalisation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Compte numérique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Compte numérique",
+              "body": "Ministry of Communications, the Digital Economy and Digitalisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Compte numérique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Compte numérique receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport-civil-aviation-and-national-meteorology",
+      "name": "Ministry of Transport, Civil Aviation and National Meteorology",
+      "description": "Ministry of Transport, Civil Aviation and National Meteorology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is filed with Ministry of Transport, Civil Aviation and National Meteorology. Ministry of Transport, Civil Aviation and National Meteorology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence aéronautique",
+          "description": "Licence aéronautique is filed with Ministry of Transport, Civil Aviation and National Meteorology. Ministry of Transport, Civil Aviation and National Meteorology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Bulletin météo officiel",
+          "description": "Bulletin météo officiel is filed with Ministry of Transport, Civil Aviation and National Meteorology. Ministry of Transport, Civil Aviation and National Meteorology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis de conduire file, so Ministry of Transport, Civil Aviation and National Meteorology sends the applicant back.",
+        "Licence aéronautique slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Bulletin météo officiel was issued without the stamp Ministry of Transport, Civil Aviation and National Meteorology requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Transport, Civil Aviation and National Meteorology will not open a Permis de conduire file from a phone photo alone.",
+        "Keep the stamped receipt for Licence aéronautique with the carte nationale d'identité until Ministry of Transport, Civil Aviation and National Meteorology marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de conduire",
+              "body": "Ministry of Transport, Civil Aviation and National Meteorology is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis de conduire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de conduire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-livestock-and-animal-production",
+      "name": "Ministry of Livestock and Animal Production",
+      "description": "Ministry of Livestock and Animal Production is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Certificat vétérinaire",
+          "description": "Certificat vétérinaire is filed with Ministry of Livestock and Animal Production. Ministry of Livestock and Animal Production is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Carte d'éleveur",
+          "description": "Carte d'éleveur is filed with Ministry of Livestock and Animal Production. Ministry of Livestock and Animal Production is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Guide de transit",
+          "description": "Guide de transit is filed with Ministry of Livestock and Animal Production. Ministry of Livestock and Animal Production is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Certificat vétérinaire file, so Ministry of Livestock and Animal Production sends the applicant back.",
+        "Carte d'éleveur slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Guide de transit was issued without the stamp Ministry of Livestock and Animal Production requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Livestock and Animal Production will not open a Certificat vétérinaire file from a phone photo alone.",
+        "Keep the stamped receipt for Carte d'éleveur with the carte nationale d'identité until Ministry of Livestock and Animal Production marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat vétérinaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat vétérinaire",
+              "body": "Ministry of Livestock and Animal Production is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Certificat vétérinaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat vétérinaire receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agricultural-production-and-industrialisation",
+      "name": "Ministry of Agricultural Production and Industrialisation",
+      "description": "Ministry of Agricultural Production and Industrialisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Leaf",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carte d'agriculteur",
+          "description": "Carte d'agriculteur is filed with Ministry of Agricultural Production and Industrialisation. Ministry of Agricultural Production and Industrialisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Certificat phytosanitaire",
+          "description": "Certificat phytosanitaire is filed with Ministry of Agricultural Production and Industrialisation. Ministry of Agricultural Production and Industrialisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier d'industrialisation",
+          "description": "Dossier d'industrialisation is filed with Ministry of Agricultural Production and Industrialisation. Ministry of Agricultural Production and Industrialisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carte d'agriculteur file, so Ministry of Agricultural Production and Industrialisation sends the applicant back.",
+        "Certificat phytosanitaire slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier d'industrialisation was issued without the stamp Ministry of Agricultural Production and Industrialisation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Agricultural Production and Industrialisation will not open a Carte d'agriculteur file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat phytosanitaire with the carte nationale d'identité until Ministry of Agricultural Production and Industrialisation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'agriculteur",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte d'agriculteur",
+              "body": "Ministry of Agricultural Production and Industrialisation is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carte d'agriculteur form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte d'agriculteur receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce-and-industry",
+      "name": "Ministry of Commerce and Industry",
+      "description": "Ministry of Commerce and Industry is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is filed with Ministry of Commerce and Industry. Ministry of Commerce and Industry is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence industrielle",
+          "description": "Licence industrielle is filed with Ministry of Commerce and Industry. Ministry of Commerce and Industry is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Carte de commerçant",
+          "description": "Carte de commerçant is filed with Ministry of Commerce and Industry. Ministry of Commerce and Industry is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Registre du commerce file, so Ministry of Commerce and Industry sends the applicant back.",
+        "Licence industrielle slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Carte de commerçant was issued without the stamp Ministry of Commerce and Industry requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Commerce and Industry will not open a Registre du commerce file from a phone photo alone.",
+        "Keep the stamped receipt for Licence industrielle with the carte nationale d'identité until Ministry of Commerce and Industry marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registre du commerce",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registre du commerce",
+              "body": "Ministry of Commerce and Industry is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Registre du commerce form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registre du commerce receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-fisheries-and-sustainable-development",
+      "name": "Ministry of Environment, Fisheries and Sustainable Development",
+      "description": "Ministry of Environment, Fisheries and Sustainable Development is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Fish",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Permis de pêche",
+          "description": "Permis de pêche is filed with Ministry of Environment, Fisheries and Sustainable Development. Ministry of Environment, Fisheries and Sustainable Development is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Certificat environnemental",
+          "description": "Certificat environnemental is filed with Ministry of Environment, Fisheries and Sustainable Development. Ministry of Environment, Fisheries and Sustainable Development is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier lac Tchad",
+          "description": "Dossier lac Tchad is filed with Ministry of Environment, Fisheries and Sustainable Development. Ministry of Environment, Fisheries and Sustainable Development is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis de pêche file, so Ministry of Environment, Fisheries and Sustainable Development sends the applicant back.",
+        "Certificat environnemental slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier lac Tchad was issued without the stamp Ministry of Environment, Fisheries and Sustainable Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Environment, Fisheries and Sustainable Development will not open a Permis de pêche file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat environnemental with the carte nationale d'identité until Ministry of Environment, Fisheries and Sustainable Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de pêche",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de pêche",
+              "body": "Ministry of Environment, Fisheries and Sustainable Development is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis de pêche form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de pêche receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism-development-culture-and-crafts",
+      "name": "Ministry of Tourism Development, Culture and Crafts",
+      "description": "Ministry of Tourism Development, Culture and Crafts is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Licence touristique",
+          "description": "Licence touristique is filed with Ministry of Tourism Development, Culture and Crafts. Ministry of Tourism Development, Culture and Crafts is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Carte d'artisan",
+          "description": "Carte d'artisan is filed with Ministry of Tourism Development, Culture and Crafts. Ministry of Tourism Development, Culture and Crafts is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Autorisation culturelle",
+          "description": "Autorisation culturelle is filed with Ministry of Tourism Development, Culture and Crafts. Ministry of Tourism Development, Culture and Crafts is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Licence touristique file, so Ministry of Tourism Development, Culture and Crafts sends the applicant back.",
+        "Carte d'artisan slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Autorisation culturelle was issued without the stamp Ministry of Tourism Development, Culture and Crafts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Tourism Development, Culture and Crafts will not open a Licence touristique file from a phone photo alone.",
+        "Keep the stamped receipt for Carte d'artisan with the carte nationale d'identité until Ministry of Tourism Development, Culture and Crafts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licence touristique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licence touristique",
+              "body": "Ministry of Tourism Development, Culture and Crafts is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Licence touristique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licence touristique receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-and-sports",
+      "name": "Ministry of Youth and Sports",
+      "description": "Ministry of Youth and Sports is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Agrément de fédération",
+          "description": "Agrément de fédération is filed with Ministry of Youth and Sports. Ministry of Youth and Sports is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Programme jeunesse",
+          "description": "Programme jeunesse is filed with Ministry of Youth and Sports. Ministry of Youth and Sports is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence sportive",
+          "description": "Licence sportive is filed with Ministry of Youth and Sports. Ministry of Youth and Sports is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Agrément de fédération file, so Ministry of Youth and Sports sends the applicant back.",
+        "Programme jeunesse slots in N'Djamena fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence sportive was issued without the stamp Ministry of Youth and Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Youth and Sports will not open a Agrément de fédération file from a phone photo alone.",
+        "Keep the stamped receipt for Programme jeunesse with the carte nationale d'identité until Ministry of Youth and Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agrément de fédération",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Agrément de fédération",
+              "body": "Ministry of Youth and Sports is a desk in the Halina III government formed in N'Djamena on 1 April 2026. Residents show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Agrément de fédération form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Agrément de fédération receipt before you leave N'Djamena. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
